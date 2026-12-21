@@ -1,0 +1,10 @@
+name: ara3779
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Deadlines & Countdowns Routine Coach — plans a gentle time routine for countdown spans: sessions, milestones, review time and a 4-week goal (ARA 3779, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3779:
+    main: src/main.cr
