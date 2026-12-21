@@ -1,0 +1,33 @@
+{
+ "n": 3779,
+ "name": "Deadlines & Countdowns Routine Coach",
+ "function": "plans a gentle time routine for countdown spans: sessions, milestones, review time and a 4-week goal",
+ "palette": "#f97316",
+ "layout": "grid",
+ "port": 37790,
+ "defaults": [
+  3.0,
+  40.0,
+  8.0,
+  25.0
+ ],
+ "result": [
+  2.0,
+  24.0,
+  30.0,
+  12.0
+ ],
+ "inputs": [
+  "Routine sessions per week",
+  "Minutes per session",
+  "Milestones per session",
+  "Review share (%)"
+ ],
+ "outputs": [
+  "Routine hours per week",
+  "Milestones per week",
+  "Review minutes per week",
+  "4-week sessions goal"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M60 16 #f9731682 16 90 38 90 62 L98 84 H22 L30 62 #f9731630 38 38 16 60 16Z\" fill=\"#f97316\"/><circle cx=\"60\" cy=\"98\" r=\"9\" fill=\"#f97316\"/></svg>"
+}
